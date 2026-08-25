@@ -1,0 +1,200 @@
+{
+  "schemaVersion": "1.0",
+  "managedBy": "KINDRED_OMNIFRAME_WAVE12",
+  "component": "K1",
+  "class": "CONTROL_GOVERNANCE",
+  "kind": "CANONICAL_REPOSITORY",
+  "standalonePurpose": "",
+  "omniframeRole": {
+    "strata": [
+      "STRATA-INFRASTRUCTURE",
+      "STRATA-INTELLIGENCE"
+    ],
+    "ports": [
+      "PORT-4",
+      "PORT-10",
+      "PORT-5",
+      "PORT-11"
+    ],
+    "coordinate": {
+      "x": 1,
+      "xMeaning": "CONTROL_GOVERNANCE",
+      "y": [
+        4,
+        5
+      ],
+      "yMeaning": [
+        "STRATA-INFRASTRUCTURE",
+        "STRATA-INTELLIGENCE"
+      ],
+      "z": 7,
+      "zMeaning": "organization",
+      "tau": {
+        "sufficiencyState": "INSUFFICIENT_STATIC_EVIDENCE",
+        "priority": 100.0,
+        "requiredStaticCoverage": 33.3,
+        "localBehaviorEvidence": null,
+        "runtimeVerified": false,
+        "productionOperational": false
+      }
+    }
+  },
+  "currentEvidence": {
+    "sufficiencyStatus": "INSUFFICIENT_STATIC_EVIDENCE",
+    "priorityScore": 100,
+    "requiredMissing": [
+      "build",
+      "tests",
+      "security",
+      "configuration",
+      "runtimeHealth",
+      "observability",
+      "resilience",
+      "recovery",
+      "evidence",
+      "authority",
+      "powerIn",
+      "powerOut"
+    ],
+    "recommendedMissing": [
+      "contractTesting",
+      "staticQuality",
+      "performance",
+      "resourceEnvelope",
+      "deployment",
+      "release"
+    ],
+    "specializedUnassessed": [
+      "identityLifecycle",
+      "rbac",
+      "policyRegression",
+      "auditTrail",
+      "revocation"
+    ]
+  },
+  "strengths": null,
+  "weaknesses": [
+    "build",
+    "tests",
+    "security",
+    "configuration",
+    "runtimeHealth",
+    "observability",
+    "resilience",
+    "recovery",
+    "evidence",
+    "authority",
+    "powerIn",
+    "powerOut",
+    "contractTesting",
+    "staticQuality",
+    "performance",
+    "resourceEnvelope",
+    "deployment",
+    "release",
+    "identityLifecycle",
+    "rbac",
+    "policyRegression",
+    "auditTrail",
+    "revocation"
+  ],
+  "differentiation": {
+    "status": "INSUFFICIENT_EVIDENCE_FOR_EXTRAORDINARY_CLAIM",
+    "heuristicScore": 1,
+    "noveltyClaimVerified": false,
+    "marketDemandVerified": false,
+    "monetizationVerified": false
+  },
+  "pipelines": {
+    "inheritedSharedTrunks": [
+      "contractTesting",
+      "performance",
+      "staticQuality",
+      "release",
+      "observability",
+      "deployment",
+      "recovery",
+      "powerOut",
+      "build",
+      "runtimeHealth",
+      "security",
+      "resilience",
+      "powerIn",
+      "evidence",
+      "resourceEnvelope",
+      "tests",
+      "configuration",
+      "authority"
+    ],
+    "ingress": [
+      "identity-bound-input",
+      "component-data",
+      "mission-or-event"
+    ],
+    "egress": [
+      "result",
+      "telemetry",
+      "evidence"
+    ]
+  },
+  "authority": {
+    "powerIn": [
+      "identity",
+      "policy",
+      "bounded-capability",
+      "lease-or-budget"
+    ],
+    "powerOut": [
+      "bounded-dispatch",
+      "signed-intent",
+      "evidenced-output"
+    ],
+    "invariant": "POWER_OUT <= AUTHORIZED_POWER_IN",
+    "founderRootAuthority": false,
+    "externalAuthority": false
+  },
+  "failure": {
+    "drains": [
+      "deny",
+      "retry-bounded",
+      "quarantine",
+      "dead-letter",
+      "rollback-or-compensation",
+      "backpressure"
+    ],
+    "circulation": [
+      "observe-verify",
+      "evidence-reconcile",
+      "heartbeat-lease",
+      "resource-acquire-release"
+    ],
+    "retryMustBeBounded": true,
+    "failClosedExternalBoundary": true
+  },
+  "builder": {
+    "preferredRole": "ARCHITECT_AND_DECOMPOSER",
+    "eligible": false,
+    "eligibilityRequires": [
+      "local standard contract valid",
+      "runtime or inherited verification",
+      "no quarantined validation failure",
+      "explicit invocation contract before autonomous execution"
+    ]
+  },
+  "commerce": {
+    "productHypothesisIds": [],
+    "externalBuyerDemandVerified": false,
+    "willingnessToPayVerified": false,
+    "externalOutcomeVerified": false
+  },
+  "reality": {
+    "localStandardRegistered": true,
+    "runtimeVerified": false,
+    "integrationVerified": false,
+    "sandboxVerified": false,
+    "stagingVerified": false,
+    "externalOperational": false,
+    "productionAuthorized": false,
+    "productionOperational": false
+  }
+}
